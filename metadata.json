@@ -1,0 +1,6 @@
+{
+  "name": "GLA Market",
+  "description": "GLA University's student-to-student campus marketplace — buy, sell, post item requests, swap gear, and meet at verified safe campus pickup spots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
